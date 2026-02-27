@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <div class="navbar">
+        <b>Task Management </b>
+    </div>
+
+
+    <div class="maindiv">
+
+
+<div class="filterBar">
+
+    <div style="height: 150px; color: white; font-size: 30px; text-align: center;" ><b>Filter Task</b> </div>
+  <button onclick="setFilter('all')" class="filterBtn active">
+    📋 All Tasks
+
+    
+  </button>
+
+
+  <button onclick="setFilter('pending')" class="filterBtn">
+    ⏳ Pending Tasks </button>
+
+
+  <button onclick="setFilter('completed')" class="filterBtn">
+
+
+    ✅ Completed Tasks
+  </button>
+
+  
+</div>
+
+
+<main class="main">
+
+    <div class="topbar">
+      <h1>Manage Your Daily Task Here</h1>
+    </div>
+
+    
+    <div class="addHabit">
+      <input id="habitInput" placeholder="Add Daily Task " />
+      <button class="btnAdd" onclick="addHabit()">Add</button>
+    </div>
+
+   
+    
+    <div class="tableWrap">
+      <div class="tableHeader">
+        <div>Task</div>
+
+        <div>Status</div>
+        <div>Actions</div>
+        <div>Edit</div>
+      </div>
+<div id="habitTable"></div>
+
+
+      
+    </div>
+
+  </main>
+
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
